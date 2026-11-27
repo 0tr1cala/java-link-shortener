@@ -19,3 +19,5 @@ jobs:
           cache: maven
       - name: Build, test and lint
         run: mvn --batch-mode --no-transfer-progress verify
+      - name: Launch packaged JAR
+        run: java -jar target/java-link-shortener.jar --help
